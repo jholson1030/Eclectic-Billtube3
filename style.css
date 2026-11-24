@@ -1585,6 +1585,17 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	vertical-align: middle;
 }
 
+.chat-msg-SenegoiD .username:before {
+	background: url("https://pomf2.lain.la/f/mbtqyppy.png");
+	background-size: cover;
+	height: 30px;
+	width: 30px;
+	margin-right: 4px;
+	content: "";
+	display: inline-block;
+	vertical-align: middle;
+}
+
 /* Robobob */
 
 .chat-msg-Robobob .username,
