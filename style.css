@@ -34,7 +34,7 @@
 
 :root {
 	--btfw-top: 60px;
-	--zeb-accent-font: "Pirata One", "Special Elite", serif;
+	--zeb-accent-font: "Life Savers", sans-serif;
 	--zeb-pm-background: #2e2e2e;
 	--zeb-pm-img-min-width: 110px;
 	--zeb-pm-img-max-height: clamp(6rem, 20vh, 14rem);
@@ -53,10 +53,13 @@
 }
 
 #btfw-navhost > :is(nav.navbar, .navbar, #navbar, .navbar-fixed-top) {
-	background: linear-gradient(180deg, #3a3f4b 0%, #2b2f36 100%) !important;
-	box-shadow: inset 0 -4px 0 #7c4dba, inset 0 -6px 0 #ff6a00,
-		0 6px 18px rgba(124, 77, 186, 0.45) !important;
-	font-family: "Pirata One", serif !important;
+	background: linear-gradient(160deg, #8f2538 0%, #7a1e2e 50%, #5e1523 100%)
+			padding-box,
+		linear-gradient(135deg, #f6e7b4 0%, #e8c468 35%, #c9962e 65%, #f6e7b4 100%)
+			border-box !important;
+	box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25), 0 10px 18px rgba(0, 0, 0, 0.3),
+		0 0 18px rgba(232, 196, 104, 0.35), inset 0 0 0 2px rgba(232, 196, 104, 0.6) !important;
+	font-family: "Life Savers", serif !important;
 	font-size: 20px !important;
 	letter-spacing: 0.06em !important;
 	text-transform: uppercase !important;
@@ -283,6 +286,7 @@
 
 /* ===== change to purple drifting to red blood ===== */
 
+/*
 #messagebuffer a {
 	font-weight: 700 !important;
 	text-decoration: none !important;
@@ -302,10 +306,10 @@
 	background-size: 100% 2px, 100% 2px !important;
 	outline: none !important;
 }
+*/
 
 /* Holiday Chat Link Hover Effect (Christmas Lights) */
 
-/*
 #messagebuffer a {
 	color: #ffedc7;
 	text-decoration: none !important;
@@ -326,7 +330,7 @@
 
 @keyframes xmasLights {
 	0% {
-		color: #da111e; 
+		color: #da111e;
 		text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35), 0 0 6px rgba(218, 17, 30, 0.55),
 			0 0 14px rgba(218, 17, 30, 0.35), 0 0 22px rgba(255, 237, 199, 0.15);
 	}
@@ -346,7 +350,6 @@
 			0 0 14px rgba(251, 195, 77, 0.22);
 	}
 }
-*/
 
 /* spoiler effect */
 
