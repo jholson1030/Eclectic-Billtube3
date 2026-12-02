@@ -53,12 +53,14 @@
 }
 
 #btfw-navhost > :is(nav.navbar, .navbar, #navbar, .navbar-fixed-top) {
-	background: linear-gradient(160deg, #8f2538 0%, #7a1e2e 50%, #5e1523 100%)
-			padding-box,
-		linear-gradient(135deg, #f6e7b4 0%, #e8c468 35%, #c9962e 65%, #f6e7b4 100%)
-			border-box !important;
-	box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25), 0 10px 18px rgba(0, 0, 0, 0.3),
-		0 0 18px rgba(232, 196, 104, 0.35), inset 0 0 0 2px rgba(232, 196, 104, 0.6) !important;
+	background: linear-gradient(
+		160deg,
+		#8f2538 0%,
+		#7a1e2e 50%,
+		#5e1523 100%
+	) !important;
+	border-bottom: 3px solid #e8c468 !important;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45) !important;
 	font-family: "Life Savers", serif !important;
 	font-size: 20px !important;
 	letter-spacing: 0.06em !important;
@@ -105,8 +107,8 @@
 	letter-spacing: 0.06em !important;
 	text-transform: uppercase !important;
 	text-decoration: none !important;
-	color: #fff4e0;
-	text-shadow: 1px 1px 0 #e63950, 2px 2px 0 #c2283d, 3px 3px 0 #7a1e2e,
+	color: #ddf7e8;
+	text-shadow: 1px 1px 0 #2e7d5b, 2px 2px 0 #1b5e40, 3px 3px 0 #0f3322,
 		4px 4px 0 #04140c !important;
 	filter: drop-shadow(0 0 10px rgba(143, 212, 176, 0.6));
 	animation: brand-lights 6s ease-in-out infinite;
@@ -180,9 +182,9 @@
 	font-family: var(--zeb-accent-font);
 	letter-spacing: 0.04em !important;
 	color: #f1e9ff !important;
-	-webkit-text-stroke: 4px rgba(255, 255, 255, 0.12) !important;
+	/* -webkit-text-stroke: 4px rgba(255, 255, 255, 0.12) !important;
 	text-shadow: 1px 1px 0 #7c4dba, 2px 2px 0 #4b2e7a,
-		3px 3px 4px rgba(0, 0, 0, 0.7), 0 0 18px rgba(255, 106, 0, 0.55) !important;
+		3px 3px 4px rgba(0, 0, 0, 0.7), 0 0 18px rgba(255, 106, 0, 0.55) !important; */
 }
 
 #btfw-navhost .btfw-nav-avatar {
