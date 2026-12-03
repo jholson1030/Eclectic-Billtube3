@@ -532,6 +532,15 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	) !important;
 }
 
+.sky {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	box-sizing: border-box;
+	width: 100%;
+}
+
 /* TOP BAR */
 .motd-topbar {
 	display: flex;
