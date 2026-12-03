@@ -541,6 +541,16 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	width: 100%;
 }
 
+.moty {
+	color: #e8c468;
+	font-size: clamp(16px, 2.3vw, 30px);
+	text-shadow: 0 2px 2px rgba(4, 20, 12, 0.9), 0 0 4px rgba(4, 20, 12, 0.8),
+		0 0 14px rgba(232, 196, 104, 0.45), 0 0 30px rgba(232, 196, 104, 0.3),
+		0 0 44px rgba(255, 244, 224, 0.18);
+	line-height: 1.2;
+	letter-spacing: 1px;
+}
+
 /* TOP BAR */
 .motd-topbar {
 	display: flex;
@@ -779,6 +789,7 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	box-sizing: border-box;
 	width: 100%;
 	min-height: 80px;
+	margin-top: 80px;
 	gap: 14px clamp(16px, 3vw, 32px);
 	padding: 24px clamp(14px, 3vw, 28px) max(18px, env(safe-area-inset-bottom));
 	border-top: 6px solid transparent;
