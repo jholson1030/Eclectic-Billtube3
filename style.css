@@ -921,13 +921,6 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	}
 }
 
-@media (prefers-reduced-motion: reduce) {
-	#messagebuffer .chat-msg-Zeb-Dev .username,
-	#messagebuffer .clr_Zeb-Dev {
-		animation: none;
-	}
-}
-
 .chat-msg-Zeb-Dev .username:before {
 	background: url("https://www.multivu.com/players/English/9191751-faze-clan-reaches-10-billion-viewers-on-giphy/image/ChristmasSticker_1700089189631-HR.gif");
 	background-size: cover;
@@ -935,7 +928,7 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	width: 40px;
 	margin-right: 6px;
 	content: "";
-	display: inline-block;
+	display: inline-block;x
 	vertical-align: middle;
 }
 
