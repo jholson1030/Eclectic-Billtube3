@@ -122,43 +122,91 @@
 }
 
 @keyframes brand-lights {
-	0% {
-		color: #ffe0e4;
-		filter: drop-shadow(0 0 16px rgba(230, 57, 80, 0.95));
+	0%, 100% {
+	  color: #FFDB58;
+	  filter:
+		drop-shadow(0 0 2px rgba(255, 180, 0, 1.0))
+		drop-shadow(0 0 8px rgba(255, 180, 0, 0.85))
+		drop-shadow(0 0 18px rgba(255, 180, 0, 0.5));
 	}
-	12.5% {
-		color: #fff4e0;
-		filter: drop-shadow(0 0 5px rgba(230, 57, 80, 0.4));
+	8.33% {
+	  color: #FFF4E0;
+	  filter:
+		drop-shadow(0 0 2px rgba(255, 244, 224, 0.35))
+		drop-shadow(0 0 8px rgba(255, 244, 224, 0.18))
+		drop-shadow(0 0 18px rgba(255, 244, 224, 0.0));
+	}
+	16.67% {
+	  color: #5BE49B;
+	  filter:
+		drop-shadow(0 0 2px rgba(0, 176, 88, 1.0))
+		drop-shadow(0 0 8px rgba(0, 176, 88, 0.85))
+		drop-shadow(0 0 18px rgba(0, 176, 88, 0.5));
 	}
 	25% {
-		color: #fff1c2;
-		filter: drop-shadow(0 0 16px rgba(232, 196, 104, 0.95));
+	  color: #FFF4E0;
+	  filter:
+		drop-shadow(0 0 2px rgba(255, 244, 224, 0.35))
+		drop-shadow(0 0 8px rgba(255, 244, 224, 0.18))
+		drop-shadow(0 0 18px rgba(255, 244, 224, 0.0));
 	}
-	37.5% {
-		color: #fff4e0;
-		filter: drop-shadow(0 0 5px rgba(232, 196, 104, 0.4));
+	33.33% {
+	  color: #9CC4FF;
+	  filter:
+		drop-shadow(0 0 2px rgba(46, 134, 255, 1.0))
+		drop-shadow(0 0 8px rgba(46, 134, 255, 1.0))
+		drop-shadow(0 0 18px rgba(46, 134, 255, 0.7));
+	}
+	41.67% {
+	  color: #FFF4E0;
+	  filter:
+		drop-shadow(0 0 2px rgba(255, 244, 224, 0.35))
+		drop-shadow(0 0 8px rgba(255, 244, 224, 0.18))
+		drop-shadow(0 0 18px rgba(255, 244, 224, 0.0));
 	}
 	50% {
-		color: #ddf7e8;
-		filter: drop-shadow(0 0 16px rgba(143, 212, 176, 0.95));
+	  color: #FFFFFF;
+	  filter:
+		drop-shadow(0 0 2px rgba(255, 255, 255, 1.0))
+		drop-shadow(0 0 8px rgba(255, 255, 255, 0.7))
+		drop-shadow(0 0 18px rgba(255, 255, 255, 0.28));
 	}
-	62.5% {
-		color: #fff4e0;
-		filter: drop-shadow(0 0 5px rgba(143, 212, 176, 0.4));
+	58.33% {
+	  color: #FFF4E0;
+	  filter:
+		drop-shadow(0 0 2px rgba(255, 244, 224, 0.35))
+		drop-shadow(0 0 8px rgba(255, 244, 224, 0.18))
+		drop-shadow(0 0 18px rgba(255, 244, 224, 0.0));
+	}
+	66.67% {
+	  color: #3DBB78;
+	  filter:
+		drop-shadow(0 0 2px rgba(10, 143, 69, 1.0))
+		drop-shadow(0 0 8px rgba(10, 143, 69, 1.0))
+		drop-shadow(0 0 18px rgba(10, 143, 69, 0.6));
 	}
 	75% {
-		color: #e3f3fb;
-		filter: drop-shadow(0 0 16px rgba(191, 227, 242, 0.95));
+	  color: #FFF4E0;
+	  filter:
+		drop-shadow(0 0 2px rgba(255, 244, 224, 0.35))
+		drop-shadow(0 0 8px rgba(255, 244, 224, 0.18))
+		drop-shadow(0 0 18px rgba(255, 244, 224, 0.0));
 	}
-	87.5% {
-		color: #fff4e0;
-		filter: drop-shadow(0 0 5px rgba(191, 227, 242, 0.4));
+	83.33% {
+	  color: #5EEAD4;
+	  filter:
+		drop-shadow(0 0 2px rgba(0, 184, 169, 1.0))
+		drop-shadow(0 0 8px rgba(0, 184, 169, 0.85))
+		drop-shadow(0 0 18px rgba(0, 184, 169, 0.5));
 	}
-	100% {
-		color: #ffe0e4;
-		filter: drop-shadow(0 0 16px rgba(230, 57, 80, 0.95));
+	91.67% {
+	  color: #FFF4E0;
+	  filter:
+		drop-shadow(0 0 2px rgba(255, 244, 224, 0.35))
+		drop-shadow(0 0 8px rgba(255, 244, 224, 0.18))
+		drop-shadow(0 0 18px rgba(255, 244, 224, 0.0));
 	}
-}
+  }
 
 @media (prefers-reduced-motion: reduce) {
 	#btfw-navhost a.navbar-brand {
