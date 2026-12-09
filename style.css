@@ -945,16 +945,16 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 		#c2283d 20px 30px,
 		#fff4e0 30px 40px
 	) !important;
-	background-size: 200% 100%;
+	background-size: 200% 100% !important;
 	-webkit-background-clip: text !important;
 	background-clip: text !important;
 	letter-spacing: 1px !important;
 	color: transparent !important;
-	text-shadow: none;
+	text-shadow: none !important;
 	filter: drop-shadow(1px 0 0 #04140c) drop-shadow(-1px 0 0 #04140c)
 		drop-shadow(0 1px 0 #04140c) drop-shadow(0 -1px 0 #04140c)
 		drop-shadow(2px 2px 0 #e8c468)
-		drop-shadow(0 0 10px rgba(232, 196, 104, 0.55));
+		drop-shadow(0 0 10px rgba(232, 196, 104, 0.55)) !important;
 	display: inline-block !important;
 	position: relative !important;
 	animation: zeb-candy-slide 1.5s linear infinite;
