@@ -951,7 +951,7 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	background-size: 400px 400px, 400px 400px, 400px 400px, 400px 400px,
 	  300px 300px, 300px 300px, 300px 300px, 300px 300px,
 	  200px 200px, 200px 200px, 200px 200px, 200px 200px;
-	animation: snowfall 12s linear infinite, snowgust 9s ease-in-out infinite alternate;
+	animation: snowfall 10s linear infinite, snowgust 6s ease-in-out infinite alternate;
   }
   
   @keyframes snowfall {
