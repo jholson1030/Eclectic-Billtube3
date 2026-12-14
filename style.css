@@ -587,7 +587,8 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	align-items: center;
 	box-sizing: border-box;
 	width: 100%;
-}
+	overflow: hidden;
+  }
 
 .moty {
 	color: #e8c468;
@@ -925,6 +926,62 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 		transition: none;
 	}
 }
+
+.snow {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	background-image:
+	  radial-gradient(4px 4px at 40px 60px, #FFFFFF, transparent),
+	  radial-gradient(4px 4px at 220px 180px, #FFFFFF, transparent),
+	  radial-gradient(4px 4px at 340px 300px, #FFFFFF, transparent),
+	  radial-gradient(4px 4px at 120px 360px, #FFFFFF, transparent),
+	  radial-gradient(3px 3px at 30px 40px, #FFFFFF, transparent),
+	  radial-gradient(3px 3px at 200px 120px, #FFFFFF, transparent),
+	  radial-gradient(3px 3px at 120px 240px, #FFFFFF, transparent),
+	  radial-gradient(3px 3px at 260px 270px, #FFFFFF, transparent),
+	  radial-gradient(2px 2px at 20px 30px, #FFFFFF, transparent),
+	  radial-gradient(2px 2px at 150px 80px, #FFFFFF, transparent),
+	  radial-gradient(2px 2px at 90px 160px, #FFFFFF, transparent),
+	  radial-gradient(2px 2px at 180px 190px, #FFFFFF, transparent);
+	background-repeat: repeat;
+	background-size: 400px 400px, 400px 400px, 400px 400px, 400px 400px,
+	  300px 300px, 300px 300px, 300px 300px, 300px 300px,
+	  200px 200px, 200px 200px, 200px 200px, 200px 200px;
+	animation: snowfall 12s linear infinite, snowgust 9s ease-in-out infinite alternate;
+  }
+  
+  @keyframes snowfall {
+	to {
+	  background-position: 400px 400px, 400px 400px, 400px 400px, 400px 400px,
+		300px 300px, 300px 300px, 300px 300px, 300px 300px,
+		200px 200px, 200px 200px, 200px 200px, 200px 200px;
+	}
+  }
+  
+  @keyframes snowgust {
+	0% {
+	  transform: translateX(-70px);
+	}
+	35% {
+	  transform: translateX(60px);
+	}
+	60% {
+	  transform: translateX(10px);
+	}
+	100% {
+	  transform: translateX(75px);
+	}
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+	.snow {
+	  animation: none;
+	}
+  }
 
 /* ===== USERNAME STYLES ===== */
 

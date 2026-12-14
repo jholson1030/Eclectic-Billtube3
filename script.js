@@ -1,5 +1,5 @@
 /* ===== MOTD HOLIDAY SNOW EFFECT ===== */
-
+/*
 var particleCount = 300;
 var particleMax = 1000;
 var sky = document.querySelector(".sky");
@@ -124,3 +124,4 @@ if (window.ResizeObserver) {
 }
 
 sky.appendChild(canvas);
+*/
