@@ -927,7 +927,7 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	}
 }
 
-/*.snow {
+.snow {
 	position: absolute;
 	top: 0;
 	left: 0;
@@ -982,8 +982,6 @@ html[data-btfw-theme="dark"] .pm-panel hr {
 	  animation: none;
 	}
   }
-
-  */
 
 /* ===== USERNAME STYLES ===== */
 
